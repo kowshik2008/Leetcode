@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/kowshik2008/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0867-transpose-matrix](https://github.com/kowshik2008/Leetcode/tree/master/0867-transpose-matrix) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kowshik2008/Leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/kowshik2008/Leetcode/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
 | [1550-three-consecutive-odds](https://github.com/kowshik2008/Leetcode/tree/master/1550-three-consecutive-odds) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/kowshik2008/Leetcode/tree/master/0867-transpose-matrix) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/kowshik2008/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/kowshik2008/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kowshik2008/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/kowshik2008/Leetcode/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/kowshik2008/Leetcode/tree/master/1572-matrix-diagonal-sum) |
 ## Pigeonhole Principle
 |  |
